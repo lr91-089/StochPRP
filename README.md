@@ -1,4 +1,4 @@
-# Production Routing with Uncertain Vehicle Availability
+# Managing Uncertain Vehicle Availability in Production Routing: An Equivalent Deterministic Formulation
 
 Code for the computational experiments on the stochastic multi-vehicle production routing problem (PRP) with uncertain vehicle availability.
 
@@ -49,7 +49,7 @@ Each solver script solves one instance with one named setting. Run `python <scri
 python benders.py --instance Instances/MVPRP_Dataset_Rev/MVPRP_C10_P3_V2_I1.dat --setting base --recourse-gamma 3
 
 # Extensive form
-python extensive_form.py --instance Instances/MVPRP_Dataset_Rev/MVPRP_C10_P3_V2_I1.dat --setting review
+python extensive_form.py --instance Instances/MVPRP_Dataset_Rev/MVPRP_C10_P3_V2_I1.dat --setting base
 
 # Extensive form, deterministic counterpart (fleet size from the instance, no recourse penalties)
 python extensive_form.py --instance Instances/MVPRP_Dataset_Rev/MVPRP_C10_P3_V2_I1.dat --setting extensive_form_determ
