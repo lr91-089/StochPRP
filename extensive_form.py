@@ -832,7 +832,7 @@ def binomial_distribution(p, k, M=100):
 # ---------------------------------------------------------------------------
 
 SETTINGS = {
-    "review": {
+    "base": {
         "recourse_gamma": 3.0,
         "fixed_own": 0,
         "fixed_crowd": 0,
@@ -849,7 +849,7 @@ SETTINGS = {
         "binom_dist": False,
         "binom_p": 0.05,
     },
-    # Deterministic counterpart of "review": same cost structure, the fleet
+    # Deterministic counterpart of "base": same cost structure, the fleet
     # size given in the instance, and no recourse penalties (r_i = 0).
     "extensive_form_determ": {
         "recourse_gamma": 0.0,
